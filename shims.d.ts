@@ -20,3 +20,11 @@ declare module "src/stores/*.ts" {
     const value: any;
     export default value;
 }
+
+interface Window {
+    $sa: any; // 如果知道具体类型，可以替换 `any` 为更具体的类型
+    webkitAudioContext: any
+    MPEGMode: any
+    Lame: any
+    BitStream: any
+}

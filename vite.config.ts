@@ -1,5 +1,6 @@
 import {loadEnv, defineConfig} from 'vite';
 import vue from '@vitejs/plugin-vue'
+// import mkcert from 'vite-plugin-mkcert'
 import path from "path";
 
 export default ({mode}: { mode: any }) => {
@@ -26,7 +27,7 @@ export default ({mode}: { mode: any }) => {
                     },
                 },
             },
-            plugins: [vue()],
+            plugins: [vue(),],
             resolve: {
                 alias: {
                     '@': path.resolve(__dirname, './src'),
